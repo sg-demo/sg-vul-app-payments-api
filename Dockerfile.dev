@@ -2,7 +2,7 @@
 # Service: payments-api
 # Owner: team-payments
 # Image: registry.sg-vul-app.example/payments-api
-FROM eclipse-temurin:17.0.8_7-jdk-focal
+FROM eclipse-temurin:17-jdk
 LABEL org.opencontainers.image.title="payments-api-dev"
 ENV JAVA_TOOL_OPTIONS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
 ENV SPRING_PROFILES_ACTIVE=local
