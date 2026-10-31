@@ -4,6 +4,7 @@ Payments api: a service in the fictional sg-vul-app platform (Sourcegraph demo d
 
 - Owner: `team-payments`
 - Version: 3.2.0
+- Release branch: `release/3.1`
 
 ## Build
 
