@@ -1,5 +1,7 @@
 # sg-vul-app-payments-api
 
+![ci](https://github.com/sg-demo/sg-vul-app-payments-api/actions/workflows/ci.yml/badge.svg) ![license](https://img.shields.io/badge/license-internal-lightgrey)
+
 Payments api: a service in the fictional sg-vul-app platform (Sourcegraph demo data).
 
 - Owner: `team-payments`
